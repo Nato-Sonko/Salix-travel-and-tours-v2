@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Book affordable air tickets and get professional visa consulting with Salix Travel & Tours.">
+    <meta name="theme-color" content="#fffaf0">
+    <title>Salix Travel and Tours</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div id="public-site">
+        <!-- Site header and navigation -->
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="#top" aria-label="Salix Travel & Tours home">
+                    <img src="salix-logo.jpg" alt="" class="brand-mark brand-logo">
+                    <span>
+                        <span class="brand-name">Salix Travel &amp; Tours</span>
+                        <span class="brand-tagline">Journeys made easier</span>
+                    </span>
+                </a>
+
+                <nav class="primary-nav" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="#flights">Flights</a></li>
+                        <li><a href="#visa">Visa Consulting</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a class="button button-primary button-small" href="#flights">Book Air Ticket</a>
+                    <a class="button button-secondary button-small" href="#visa">Visa Consulting</a>
+                </div>
+
+                <button id="mobile-menu-btn" class="mobile-menu-button" type="button" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="mobile-nav">
+                    <i data-lucide="menu" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+                <ul class="nav-list">
+                    <li><a href="#flights">Flights</a></li>
+                    <li><a href="#visa">Visa Consulting</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a class="button button-primary" href="#flights">Book Air Ticket</a></li>
+                    <li><a class="button button-secondary" href="#visa">Visa Consulting</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Public website content -->
+        <main id="main-content">
+            <!-- Homepage hero -->
+            <section class="hero" aria-labelledby="hero-title">
+                <div class="container hero-grid">
+                    <div>
+                        <h1 id="hero-title">Effortless Flight Booking &amp; Expert Visa Support</h1>
+                        <p class="hero-copy">
+                            Book affordable air tickets and get professional visa consulting — all in one place.
+                            Convenient, secure, and stress-free.
+                        </p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="#flights">Book a Flight</a>
+                            <a class="button button-secondary" href="#visa">Visa Consulting</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-media">
+                        <img class="hero-image"
+                            src="https://images.pexels.com/photos/615060/pexels-photo-615060.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280"
+                            alt="Airplane wing above the clouds at sunset" fetchpriority="high">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Flight search and booking guidance -->
+            <section id="flights" class="section section-tint" aria-labelledby="flights-title">
+                <div class="container-narrow">
+                    <h2 id="flights-title" class="section-heading">Book Your Air Ticket</h2>
+                    <p class="section-intro">
+                        Submit your travel details and our team will contact you to assist with your flight booking.
+                    </p>
+                    <form id="flight-form" class="form-panel form-stack">
+                        <div class="field-grid">
+                            <div class="field">
+                                <label for="full-name">Full Name</label>
+                                <input id="full-name" name="full_name" type="text" placeholder="Enter your full name"
+                                    required>
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Email Address</label>
+                                <input id="email" name="email" type="email" placeholder="Enter your email address"
+                                    required>
+                            </div>
+
+                            <div class="field">
+                                <label for="phone">Phone Number</label>
+                                <input id="phone" name="phone" type="tel" placeholder="Enter your phone number"
+                                    required>
+                            </div>
+
+                            <div class="field">
+                                <label for="departure">Departure City</label>
+                                <input id="departure" name="departure" type="text" placeholder="e.g. Banjul" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="destination">Destination</label>
+                                <input id="destination" name="destination" type="text" placeholder="e.g. London"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="field-grid field-grid-three">
+
+                            <div class="field">
+                                <label for="travel-date">Travel Date</label>
+                                <input id="travel-date" name="travel_date" type="date" required>
+                            </div>
+                            <div class="field">
+                                <label for="passengers">Passengers</label>
+                                <select id="passengers" name="passengers">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5+</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="travel-class">Class</label>
+                                <select id="travel-class" name="travel_class">
+                                    <option>Economy</option>
+                                    <option>Business</option>
+                                    <option>First Class</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button class="button button-primary button-block" type="submit">
+                            Submit Flight Request
+                        </button>
+
+                    </form>
+
+                    <article class="booking-panel" aria-labelledby="manage-booking-title">
+                        <h3 id="manage-booking-title">Manage My Booking</h3>
+                        <p>Enter a reference to see guidance. Live booking lookup is not connected on this demo page.
+                        </p>
+
+                        <form id="manage-booking-form" class="booking-form">
+                            <label class="visually-hidden" for="booking-reference">Booking reference</label>
+                            <input class="search-input" id="booking-reference" name="booking-reference" type="text"
+                                required placeholder="e.g. SALIX-2026-001">
+                            <button class="button button-secondary" type="submit">Check booking</button>
+                        </form>
+
+                        <p id="manage-booking-status" class="status-message" role="status" hidden></p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Visa consulting and payment information -->
+            <section id="visa" class="section" aria-labelledby="visa-title">
+                <div class="container-narrow">
+                    <h2 id="visa-title" class="section-heading">Visa Consulting</h2>
+                    <p class="section-intro">
+                        The request form is a demo only. It does not send or save visa case details.
+                    </p>
+
+                    <form id="visa-form" class="form-panel form-stack">
+                        <section class="kyc-panel" aria-labelledby="kyc-title">
+                            <h3 id="kyc-title">Basic KYC</h3>
+
+                            <div class="field-grid">
+                                <div class="field">
+                                    <label for="customer-name">Full Name</label>
+                                    <input id="customer-name" name="customer-name" required type="text"
+                                        autocomplete="name" placeholder="Your full name">
+                                </div>
+                                <div class="field">
+                                    <label for="date-of-birth">Date of Birth</label>
+                                    <input id="date-of-birth" name="date-of-birth" required type="date">
+                                </div>
+                                <div class="field">
+                                    <label for="nationality">Nationality</label>
+                                    <input id="nationality" name="nationality" required type="text"
+                                        placeholder="Your nationality">
+                                </div>
+                                <div class="field">
+                                    <label for="phone-number">Phone Number</label>
+                                    <input id="phone-number" name="phone-number" required type="tel" autocomplete="tel"
+                                        placeholder="Your phone number">
+                                </div>
+                                <div class="field">
+                                    <label for="customer-email">Email</label>
+                                    <input id="customer-email" name="customer-email" required type="email"
+                                        autocomplete="email" placeholder="you@email.com">
+                                </div>
+                                <div class="field">
+                                    <label for="occupation">Occupation</label>
+                                    <input id="occupation" name="occupation" required type="text"
+                                        placeholder="Your occupation">
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <label for="address">Address</label>
+                                <input id="address" name="address" required type="text" autocomplete="street-address"
+                                    placeholder="Your address">
+                            </div>
+                            <div class="field">
+                                <label for="travel-purpose">Purpose of Travel</label>
+                                <textarea id="travel-purpose" name="travel-purpose" required rows="2"
+                                    placeholder="Why are you travelling?"></textarea>
+                            </div>
+
+                            <div class="notice" role="note">
+                                <strong>Secure document upload is not available yet.</strong>
+                                Passport photos, passports, IDs, and bank statements must only be collected through a
+                                protected backend with authenticated access and encrypted file storage. These fields are
+                                disabled, and this form does not send or save your information.
+                            </div>
+
+                            <div class="field-grid">
+                                <div class="field">
+                                    <label for="passport-photo">Passport photo (optional)</label>
+                                    <input id="passport-photo" type="file" accept="image/*" disabled>
+                                    <p class="helper-text">Unavailable until secure upload is configured.</p>
+                                </div>
+                                <div class="field">
+                                    <label for="passport-document">Passport (required for application)</label>
+                                    <input id="passport-document" type="file" accept=".pdf,image/*" disabled>
+                                    <p class="helper-text">Do not email passport documents through this page.</p>
+                                </div>
+                                <div class="field">
+                                    <label for="id-document">ID (optional)</label>
+                                    <input id="id-document" type="file" accept=".pdf,image/*" disabled>
+                                </div>
+                                <div class="field">
+                                    <label for="bank-statement">Bank Statement (optional)</label>
+                                    <input id="bank-statement" type="file" accept=".pdf,image/*" disabled>
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="field">
+                            <label for="case-ref">Case Reference / Booking Number</label>
+                            <input id="case-ref" name="case-ref" type="text" placeholder="e.g. SALIX-2026-001">
+                        </div>
+                        <div class="field">
+                            <label for="visa-message">Message / Details</label>
+                            <textarea id="visa-message" name="visa-message" rows="3"
+                                placeholder="Describe your visa case..."></textarea>
+                        </div>
+
+                        <button class="button button-secondary button-block" type="submit">Validate Visa Form
+                            (Demo)</button>
+                        <p id="visa-status" class="status-message" role="status" aria-live="polite" hidden></p>
+                    </form>
+
+                    <section class="payment-panel" aria-labelledby="payment-options-title">
+                        <h3 id="payment-options-title">Payment Methods</h3>
+                        <p class="section-intro">
+                            Review payment methods that may be supported for your location. Online checkout is not
+                            connected on this demo page.
+                        </p>
+
+                        <div class="payment-grid">
+                            <article class="payment-option">
+                                <h4>The Gambia</h4>
+                                <p>Wave • APS • Nafa</p>
+                                <p class="helper-text">Additional local payment methods can be added as needed.</p>
+                            </article>
+                            <article class="payment-option">
+                                <h4>International</h4>
+                                <p>Visa • Mastercard • PayPal • Klarna</p>
+                            </article>
+                        </div>
+
+                        <p class="provider-note">
+                            These payment methods are informational only. Location detection and checkout are not
+                            connected. A payment provider integration is required before accepting money online.
+                        </p>
+                        <a class="button button-primary button-block" href="#contact">Contact Salix About Payment</a>
+                    </section>
+                </div>
+            </section>
+
+            <!-- Travel services -->
+            <section id="services" class="section section-tint" aria-labelledby="services-title">
+                <div class="container">
+                    <h2 id="services-title" class="section-heading">Our Services</h2>
+
+                    <div class="card-grid">
+                        <article class="service-card">
+                            <span class="service-icon"><i data-lucide="plane" aria-hidden="true"></i></span>
+                            <h3>Air Ticket Booking</h3>
+                            <p>Find and book flights to destinations worldwide at competitive prices.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-icon blue"><i data-lucide="file-check" aria-hidden="true"></i></span>
+                            <h3>Visa Consulting</h3>
+                            <p>Expert guidance on visa applications, documentation, and case management.</p>
+                            <a class="service-link" href="#visa">Explore Visa Consulting</a>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-icon teal"><i data-lucide="compass" aria-hidden="true"></i></span>
+                            <h3>Travel Assistance</h3>
+                            <p>End-to-end travel support including itineraries, insurance, and more.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-icon green"><i data-lucide="shield-check"
+                                    aria-hidden="true"></i></span>
+                            <h3>Secure Payments</h3>
+                            <p>Payment options can be connected through a secure payment provider.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-icon blue"><i data-lucide="graduation-cap"
+                                    aria-hidden="true"></i></span>
+                            <h3>Study Abroad</h3>
+                            <p>Guidance to help students explore international study opportunities and plan their next
+                                steps.</p>
+                            <a class="service-link" href="#study-abroad">Explore Study Abroad</a>
+                        </article>
+                    </div>
+
+                    <!-- Study Abroad guidance -->
+                    <section id="study-abroad" class="study-abroad" aria-labelledby="study-abroad-title">
+                        <div class="study-abroad-intro">
+                            <p class="section-eyebrow">Study Abroad guidance</p>
+                            <h2 id="study-abroad-title">Your Future Starts Here – Study Abroad</h2>
+                            <p>
+                                Salix Travel &amp; Tours helps students explore international study opportunities and
+                                take practical next steps toward studying abroad. We can offer guidance as you research
+                                options and prepare your applications, without promising admission, scholarships, or
+                                visa approval.
+                            </p>
+                        </div>
+
+                        <section class="study-destinations" aria-labelledby="study-destinations-title">
+                            <h3 id="study-destinations-title">Explore study destinations</h3>
+                            <ul class="destination-list">
+                                <li>Canada</li>
+                                <li>United States</li>
+                                <li>United Kingdom</li>
+                                <li>Italy</li>
+                            </ul>
+                        </section>
+
+                        <section class="study-support" aria-labelledby="study-support-title">
+                            <h3 id="study-support-title">How we can help</h3>
+                            <div class="study-support-grid">
+                                <article>
+                                    <h4>University and institution selection</h4>
+                                    <p>Explore institutions and programs that fit your interests and plans.</p>
+                                </article>
+                                <article>
+                                    <h4>Admission guidance</h4>
+                                    <p>Understand typical admission steps and requirements for your chosen institution.
+                                    </p>
+                                </article>
+                                <article>
+                                    <h4>Application assistance</h4>
+                                    <p>Get help understanding application materials, timelines, and next steps.</p>
+                                </article>
+                                <article>
+                                    <h4>Scholarship opportunities</h4>
+                                    <p>Learn where to look for scholarships and how to prepare funding applications.</p>
+                                </article>
+                                <article>
+                                    <h4>Study visa guidance</h4>
+                                    <p>Review general visa process information for your intended destination.</p>
+                                </article>
+                            </div>
+                        </section>
+
+                        <div class="study-actions">
+                            <a class="button button-primary"
+                                href="mailto:info@salixtravel.com?subject=Study%20Abroad%20Consultation">
+                                Book a Consultation
+                            </a>
+                            <a class="button button-secondary"
+                                href="https://wa.me/2203854233?text=Hello%20Salix%20Travel%2C%20I%20would%20like%20to%20ask%20about%20study%20abroad%20guidance."
+                                target="_blank" rel="noopener noreferrer">
+                                Contact Us on WhatsApp
+                                <span class="visually-hidden"> (opens in a new tab)</span>
+                            </a>
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <!-- How it works -->
+            <section class="section" aria-labelledby="how-title">
+                <div class="container">
+                    <h2 id="how-title" class="section-heading">How It Works</h2>
+
+                    <div class="steps-grid">
+                        <article class="step-card">
+                            <span class="step-number" aria-hidden="true">1</span>
+                            <h3>Choose a Service</h3>
+                            <p>Enter your departure, destination, and travel dates to find available flights.</p>
+                        </article>
+                        <article class="step-card">
+                            <span class="step-number" aria-hidden="true">2</span>
+                            <h3>Submit Your Details</h3>
+                            <p>Share your flight or visa details so we can help.</p>
+                        </article>
+                        <article class="step-card">
+                            <span class="step-number" aria-hidden="true">3</span>
+                            <h3>Confirm &amp; Pay</h3>
+                            <p>Payment checkout must be connected before customers can pay online.</p>
+                        </article>
+                        <article class="step-card">
+                            <span class="step-number" aria-hidden="true">4</span>
+                            <h3>Receive Confirmation</h3>
+                            <p>Booking confirmations and reference updates require a connected booking service.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trust and service information -->
+            <section class="section section-trust" aria-labelledby="trust-title">
+                <div class="container-narrow">
+                    <h2 id="trust-title" class="section-heading">Why Choose Salix Travel</h2>
+
+                    <div class="trust-grid">
+                        <div class="trust-item">
+                            <i data-lucide="award" aria-hidden="true"></i>
+                            <p>Trusted &amp; Reliable Service</p>
+                        </div>
+                        <div class="trust-item">
+                            <i data-lucide="lock" aria-hidden="true"></i>
+                            <p>Customer Data Privacy</p>
+                        </div>
+                        <div class="trust-item">
+                            <i data-lucide="headphones" aria-hidden="true"></i>
+                            <p>Fast &amp; Responsive Support</p>
+                        </div>
+                        <div class="trust-item">
+                            <i data-lucide="heart" aria-hidden="true"></i>
+                            <p>Personalized Travel Care</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Frequently asked questions -->
+            <section id="faq" class="section section-tint" aria-labelledby="faq-title">
+                <div class="container-narrow">
+                    <h2 id="faq-title" class="section-heading">Frequently Asked Questions</h2>
+
+                    <div class="faq-list" id="faq-list">
+                        <article class="faq-item">
+                            <h3>
+                                <button type="button" class="faq-toggle" aria-expanded="false"
+                                    aria-controls="faq-answer-1">
+                                    <span>How do I book a flight?</span>
+                                    <i data-lucide="chevron-down" aria-hidden="true"></i>
+                                </button>
+                            </h3>
+                            <div id="faq-answer-1" class="faq-answer" hidden>
+                                <p>Use the flight form to open Google Flights and compare options. Complete your booking
+                                    with the airline or booking provider.</p>
+                            </div>
+                        </article>
+                        <article class="faq-item">
+                            <h3>
+                                <button type="button" class="faq-toggle" aria-expanded="false"
+                                    aria-controls="faq-answer-2">
+                                    <span>How does the visa consulting payment work?</span>
+                                    <i data-lucide="chevron-down" aria-hidden="true"></i>
+                                </button>
+                            </h3>
+                            <div id="faq-answer-2" class="faq-answer" hidden>
+                                <p>The visa form is a non-submitting demo. Secure case intake and follow-up require a
+                                    protected backend and staff workflow.</p>
+                            </div>
+                        </article>
+                        <article class="faq-item">
+                            <h3>
+                                <button type="button" class="faq-toggle" aria-expanded="false"
+                                    aria-controls="faq-answer-3">
+                                    <span>Is my payment information secure?</span>
+                                    <i data-lucide="chevron-down" aria-hidden="true"></i>
+                                </button>
+                            </h3>
+                            <div id="faq-answer-3" class="faq-answer" hidden>
+                                <p>Online payment is not connected on this demo page. Use a configured payment provider
+                                    before accepting payments online.</p>
+                            </div>
+                        </article>
+                        <article class="faq-item">
+                            <h3>
+                                <button type="button" class="faq-toggle" aria-expanded="false"
+                                    aria-controls="faq-answer-4">
+                                    <span>How long does it take to get a booking confirmation?</span>
+                                    <i data-lucide="chevron-down" aria-hidden="true"></i>
+                                </button>
+                            </h3>
+                            <div id="faq-answer-4" class="faq-answer" hidden>
+                                <p>Confirmation times depend on the airline or booking provider. Visa requests are not
+                                    submitted from this demo page.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact information -->
+            <section id="contact" class="section" aria-labelledby="contact-title">
+                <div class="container-narrow">
+                    <h2 id="contact-title" class="section-heading">Get in Touch</h2>
+                    <p class="section-intro">Have questions or need assistance? Reach out to our team anytime.</p>
+
+                    <address class="contact-grid">
+                        <div class="contact-item">
+                            <i data-lucide="mail" aria-hidden="true"></i>
+                            <p><a href="mailto:info@salixtravel.com">info@salixtravel.com</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone" aria-hidden="true"></i>
+                            <p><a href="tel:+2203854233">+2203854233</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="clock" aria-hidden="true"></i>
+                            <p>Mon–Sat: 8am – 6pm</p>
+                        </div>
+                    </address>
+
+                    <p class="contact-cta">
+                        <a class="button button-primary" href="#flights">Book Your Trip Now</a>
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Site footer -->
+        <footer class="site-footer">
+            <p>© 2026 Salix Travel &amp; Tours. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Admin dashboard demo -->
+    <section id="admin-panel" class="admin-shell" aria-label="Admin dashboard demo" hidden>
+        <aside class="admin-sidebar">
+            <div class="admin-brand">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span>
+                    <strong>Salix Travel</strong>
+                    <small>Admin preview</small>
+                </span>
+            </div>
+
+            <nav id="admin-nav" class="admin-nav" aria-label="Admin navigation">
+                <ul class="admin-nav-list">
+                    <li><button class="admin-sidebar-link active" type="button" data-tab="dashboard"><i
+                                data-lucide="layout-dashboard" aria-hidden="true"></i> Dashboard</button></li>
+                    <li><button class="admin-sidebar-link" type="button" data-tab="roles"><i data-lucide="shield"
+                                aria-hidden="true"></i> Roles &amp; Permissions</button></li>
+                    <li><button class="admin-sidebar-link" type="button" data-tab="users"><i data-lucide="users"
+                                aria-hidden="true"></i> Team Members</button></li>
+                    <li><button class="admin-sidebar-link" type="button" data-tab="visa-intake"><i
+                                data-lucide="file-input" aria-hidden="true"></i> Visa Intake</button></li>
+                    <li><button class="admin-sidebar-link" type="button" data-tab="audit"><i data-lucide="scroll-text"
+                                aria-hidden="true"></i> Audit Log</button></li>
+                </ul>
+            </nav>
+
+            <button id="back-to-site-btn" class="admin-back" type="button">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                Back to Website
+            </button>
+        </aside>
+
+        <section class="admin-main" aria-labelledby="admin-page-title">
+            <header class="admin-header">
+                <h1 id="admin-page-title">Admin Dashboard</h1>
+                <span>Demo preview</span>
+            </header>
+
+            <div class="admin-content">
+                <p class="admin-demo-notice">
+                    <strong>Demo only:</strong> this preview has no authentication or backend. Counts are sample values;
+                    demo entries exist only until refresh. No real invitations, payments, bookings, visa requests, or
+                    admin operations are connected. Do not enter real customer information.
+                </p>
+
+                <!-- Dashboard overview and Version 8 entries -->
+                <section id="tab-dashboard" class="admin-tab" aria-label="Dashboard">
+                    <div class="stats-grid">
+                        <article class="admin-stat">
+                            <span class="stat-icon"><i data-lucide="plane" aria-hidden="true"></i></span>
+                            <span>
+                                <p>Sample Bookings</p>
+                                <strong>24</strong>
+                            </span>
+                        </article>
+                        <article class="admin-stat">
+                            <span class="stat-icon"><i data-lucide="file-check" aria-hidden="true"></i></span>
+                            <span>
+                                <p>Sample Visa Cases</p>
+                                <strong>7</strong>
+                            </span>
+                        </article>
+                        <article class="admin-stat">
+                            <span class="stat-icon"><i data-lucide="credit-card" aria-hidden="true"></i></span>
+                            <span>
+                                <p>Sample Paid Services</p>
+                                <strong>18</strong>
+                            </span>
+                        </article>
+                        <article class="admin-stat">
+                            <span class="stat-icon"><i data-lucide="activity" aria-hidden="true"></i></span>
+                            <span>
+                                <p>Demo Actions</p>
+                                <strong id="stat-activity-count">0</strong>
+                            </span>
+                        </article>
+                    </div>
+
+                    <section class="admin-panel" aria-labelledby="version-title">
+                        <h2 id="version-title">Version 8 Data Tracking</h2>
+                        <p>Collect and manage release records for the Salix admin team. Entries in this preview are
+                            temporary.</p>
+
+                        <form id="version-8-form" class="admin-form-grid">
+                            <div class="field">
+                                <label for="version-name">Version name</label>
+                                <input id="version-name" required>
+                            </div>
+                            <div class="field">
+                                <label for="version-status">Status</label>
+                                <select id="version-status">
+                                    <option>Draft</option>
+                                    <option>In Review</option>
+                                    <option>Approved</option>
+                                    <option>Archived</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="version-owner">Owner</label>
+                                <input id="version-owner" required>
+                            </div>
+                            <div class="field">
+                                <label for="version-source">Source</label>
+                                <input id="version-source">
+                            </div>
+                            <div class="field">
+                                <label for="version-date">Date added</label>
+                                <input id="version-date" type="date" required>
+                            </div>
+                            <div class="field">
+                                <label for="version-notes">Notes</label>
+                                <textarea id="version-notes" rows="2"></textarea>
+                            </div>
+                            <div>
+                                <button class="button button-primary button-small" type="submit">Save Version 8
+                                    Entry</button>
+                                <span id="version-save-status" class="status-message" role="status" hidden>Saved in this
+                                    preview.</span>
+                            </div>
+                        </form>
+
+                        <div class="admin-table-wrap">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Version name</th>
+                                        <th>Status</th>
+                                        <th>Owner</th>
+                                        <th>Date added</th>
+                                        <th>Notes</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="version-8-tbody"></tbody>
+                            </table>
+                            <p id="version-8-empty" class="admin-empty">No Version 8 entries yet.</p>
+                        </div>
+                    </section>
+
+                    <section class="admin-panel" aria-labelledby="activity-title">
+                        <h2 id="activity-title">Recent Activity</h2>
+                        <div id="recent-activity-list">
+                            <p class="admin-empty">No demo activity yet.</p>
+                        </div>
+                    </section>
+                </section>
+
+                <!-- Roles and permissions -->
+                <section id="tab-roles" class="admin-tab" aria-label="Roles and permissions" hidden>
+                    <div class="admin-toolbar">
+                        <h2>Manage Roles</h2>
+                        <button id="add-role-btn" class="button button-primary button-small" type="button">New
+                            Role</button>
+                    </div>
+                    <div id="roles-list" class="admin-card-grid"></div>
+                    <p id="roles-empty" class="admin-empty">No demo roles yet. Create a role to preview this feature.
+                    </p>
+                    <p id="role-action-status" class="status-message" role="status" aria-live="polite" hidden></p>
+                </section>
+
+                <!-- Team members -->
+                <section id="tab-users" class="admin-tab" aria-label="Team members" hidden>
+                    <div class="admin-toolbar">
+                        <input id="user-search" class="search-input admin-search" type="search"
+                            placeholder="Search users..." aria-label="Search team members">
+                        <button id="invite-user-btn" class="button button-primary button-small" type="button">Invite
+                            User</button>
+                    </div>
+
+                    <div class="admin-table-wrap">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="users-tbody"></tbody>
+                        </table>
+                        <p id="users-empty" class="admin-empty">No demo team members yet. Invite someone to preview this
+                            feature.</p>
+                    </div>
+                    <p id="user-action-status" class="status-message" role="status" aria-live="polite" hidden></p>
+                </section>
+
+                <!-- Visa intake demo -->
+                <section id="tab-visa-intake" class="admin-tab" aria-label="Visa intake" hidden>
+                    <section class="admin-panel">
+                        <h2>Visa Intake</h2>
+                        <p>Review submitted visa cases, payment tracking, and onboarding status.</p>
+                        <div class="notice">
+                            Live visa records and document review require an authenticated backend and protected file
+                            storage. This demo does not collect customer records.
+                        </div>
+
+                        <div class="admin-table-wrap">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Client</th>
+                                        <th>Case reference</th>
+                                        <th>Client stage</th>
+                                        <th>Payment tracking</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="visa-intake-tbody"></tbody>
+                            </table>
+                            <p id="visa-intake-empty" class="admin-empty">No visa submissions are connected to this
+                                preview.</p>
+                        </div>
+                    </section>
+                </section>
+
+                <!-- Audit log -->
+                <section id="tab-audit" class="admin-tab" aria-label="Audit log" hidden>
+                    <div class="admin-table-wrap">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Actor</th>
+                                    <th>Action</th>
+                                    <th>Target</th>
+                                </tr>
+                            </thead>
+                            <tbody id="audit-tbody"></tbody>
+                        </table>
+                        <p id="audit-empty" class="admin-empty">No demo audit entries yet.</p>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </section>
+
+    <!-- Admin dashboard toggle -->
+    <button id="admin-toggle-fab" class="admin-toggle" type="button" aria-label="Open admin demo preview"
+        title="Open admin demo preview">
+        <i data-lucide="settings" aria-hidden="true"></i>
+    </button>
+
+    <!-- Role editor dialog -->
+    <section id="role-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="role-modal-title"
+        hidden>
+        <div class="modal">
+            <h2 id="role-modal-title">Create Role</h2>
+            <form id="role-form" class="modal-form">
+                <div class="field">
+                    <label for="role-name-input">Role Name</label>
+                    <input id="role-name-input" required>
+                </div>
+
+                <fieldset class="permission-list">
+                    <legend class="field-label">Permissions</legend>
+                    <div id="perm-toggles"></div>
+                </fieldset>
+
+                <div class="modal-actions">
+                    <button class="button button-primary" type="submit">Save</button>
+                    <button id="role-cancel-btn" class="button button-secondary" type="button">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Team member invitation dialog -->
+    <section id="invite-modal" class="modal-backdrop" role="dialog" aria-modal="true"
+        aria-labelledby="invite-modal-title" hidden>
+        <div class="modal">
+            <h2 id="invite-modal-title">Invite Team Member</h2>
+            <form id="invite-form" class="modal-form">
+                <div class="field">
+                    <label for="invite-name">Name</label>
+                    <input id="invite-name" required>
+                </div>
+                <div class="field">
+                    <label for="invite-email">Email</label>
+                    <input id="invite-email" type="email" required>
+                </div>
+                <div class="field">
+                    <label for="invite-role">Role</label>
+                    <select id="invite-role"></select>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="button button-primary" type="submit">Invite</button>
+                    <button id="invite-cancel-btn" class="button button-secondary" type="button">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </section>
+</body>
+
+</html>
